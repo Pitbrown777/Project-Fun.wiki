@@ -20,6 +20,7 @@ be the first at level X???
     * Find bugs to get XP
 * Projects
     * Spend hours in a project to gain XP
+    * Projects geht their Rating from the average rating of all player
 * Configure
     * Project names
     * Loot box content
