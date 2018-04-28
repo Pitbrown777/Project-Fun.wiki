@@ -1,5 +1,3 @@
-Welcome to the Hello-World wiki!
-
 ### Features
 * Achievements
 * Experience points
