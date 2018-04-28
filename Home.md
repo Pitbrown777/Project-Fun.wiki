@@ -1,18 +1,18 @@
 ### Features
 * Achievements
 * Experience points
-** Can have levels
-** Spend XP for training
+    * Can have levels
+    * Spend XP for training
 * Projects
-** Spend hours in a project to gain XP
+    * Spend hours in a project to gain XP
 * Configure
-** Project names
-** Loot box content
+    * Project names
+    * Loot box content
 * Share achievements
 * Share XP Level
 * Loot boxes
 * Loose achievement points
-** if not spending time in a project (vacation)
+    * if not spending time in a project (vacation)
 * Get new abilities
-** via training
+    * via training
 
